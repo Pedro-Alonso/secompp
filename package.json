@@ -9,6 +9,7 @@
     "dev:backend": "cd apps/platform-api && yarn start:dev",
     "dev:frontend": "cd apps/platform-ui && yarn dev",
     "start": "concurrently \"yarn start:backend\" \"yarn start:frontend\"",
+    "install": "concurrently \"cd apps/platform-api && yarn install\" \"cd apps/platform-ui && yarn install\"",
     "prepare": "husky"
   },
   "author": "",
